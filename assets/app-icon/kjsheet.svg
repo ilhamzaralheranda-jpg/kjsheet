@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  kjsheet logo — original hand-written vector artwork for this project,
+  following the "Kertas & Tinta" design language (docs/kjsheet-desain-kertas-tinta.md).
+  A turmeric (#F0B429) rounded tile carrying an ink (#10141C) spreadsheet-grid
+  glyph (outline rect + header rule + column rule, as in the design HTML),
+  with a small filled square in the lower-right cell echoing the selection
+  fill-handle. Bold strokes keep the mark readable at 16-32 px.
+  PNG/ICO renders in this folder are produced from this same geometry.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="kjsheet">
+  <!-- Turmeric tile -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#F0B429"/>
+  <!-- Spreadsheet grid glyph -->
+  <rect x="128" y="128" width="256" height="256" rx="36" fill="none" stroke="#10141C" stroke-width="40"/>
+  <path d="M128 232 H384 M232 232 V384" fill="none" stroke="#10141C" stroke-width="36"/>
+  <!-- Selection fill-handle in the lower-right cell -->
+  <rect x="290" y="290" width="36" height="36" rx="8" fill="#10141C"/>
+</svg>

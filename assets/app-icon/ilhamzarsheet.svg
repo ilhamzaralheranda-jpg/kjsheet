@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  IlhamzarSheet logo — original hand-written vector artwork for this project.
+  An open workbook seen from the front: white spreadsheet pages with a faint
+  grid on a green cover tile, spine in the middle, lowercase "izs" monogram
+  underneath. Shapes are deliberately bold so the mark stays readable at
+  16-32 px. PNG/ICO renders are produced from this same geometry.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="IlhamzarSheet">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2fa84f"/>
+      <stop offset="0.55" stop-color="#12803c"/>
+      <stop offset="1" stop-color="#0a5c2c"/>
+    </linearGradient>
+    <clipPath id="pages">
+      <path d="M256 148 C214 126 152 118 92 130 L92 332 C152 320 214 328 256 350 Z"/>
+      <path d="M256 148 C298 126 360 118 420 130 L420 332 C360 320 298 328 256 350 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Green workbook cover tile -->
+  <rect x="16" y="16" width="480" height="480" rx="100" fill="url(#cover)"/>
+  <ellipse cx="170" cy="96" rx="230" ry="120" fill="#ffffff" opacity="0.08"/>
+
+  <!-- Soft shadow under the open pages -->
+  <g transform="translate(0 12)" fill="#06401f" opacity="0.35">
+    <path d="M256 148 C214 126 152 118 92 130 L92 332 C152 320 214 328 256 350 Z"/>
+    <path d="M256 148 C298 126 360 118 420 130 L420 332 C360 320 298 328 256 350 Z"/>
+  </g>
+
+  <!-- Open pages: left page white, right page a shade darker -->
+  <path d="M256 148 C214 126 152 118 92 130 L92 332 C152 320 214 328 256 350 Z"
+        fill="#ffffff" stroke="#06401f" stroke-opacity="0.55" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M256 148 C298 126 360 118 420 130 L420 332 C360 320 298 328 256 350 Z"
+        fill="#edf5ee" stroke="#06401f" stroke-opacity="0.55" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Spreadsheet grid on the pages, with a tinted header row -->
+  <g clip-path="url(#pages)">
+    <rect x="92" y="108" width="328" height="46" fill="#cdebd4"/>
+    <g stroke="#a9cfb4" stroke-width="6">
+      <path d="M132 108 V360 M172 108 V360 M212 108 V360"/>
+      <path d="M300 108 V360 M340 108 V360 M380 108 V360"/>
+      <path d="M84 182 H428 M84 222 H428 M84 262 H428 M84 302 H428"/>
+    </g>
+  </g>
+
+  <!-- Spine / centre fold -->
+  <path d="M256 148 V350" stroke="#0a5c2c" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Monogram -->
+  <text x="256" y="448" text-anchor="middle"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="88" font-weight="700" letter-spacing="4" fill="#ffffff">izs</text>
+</svg>

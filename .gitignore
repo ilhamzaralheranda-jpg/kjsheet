@@ -1,0 +1,17 @@
+# Hasil build & toolchain
+/target/
+dist/
+*.log
+
+# Preferensi & data lokal pengguna
+ui.json
+*.local.json
+.env
+.env.*
+
+# Sistem operasi / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
