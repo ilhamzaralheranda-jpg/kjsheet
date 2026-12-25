@@ -1,0 +1,28 @@
+Astryx license note (recorded 22 December 2026)
+
+Source: Astryx design system, github.com/meta/astryx, npm packages
+@astryxdesign/core@0.7.32 and @astryxdesign/theme-neutral@0.7.32,
+installed contained in this directory as a design-token reference only.
+
+License: MIT.
+  - `npm view @astryxdesign/core license` and
+    `npm view @astryxdesign/theme-neutral license` both report "MIT".
+  - The `license` field in each installed package.json is "MIT" and the
+    `author` field is "Meta Open Source".
+  - Neither npm package ships a LICENSE file inside the tarball (checked
+    the installed trees on 22 December 2026), so there is no license text
+    file to copy verbatim; this note records that fact instead of
+    reconstructing one. The upstream repository is the authoritative
+    source for the full MIT text and copyright notice.
+
+What is used here: design-token values (colours, spacing, radii, type
+scale, shadows) read from the packages' CSS custom properties, extracted
+to tokens.json / tokens-extract/ and mapped by hand into IlhamzarSheet's
+own Rust theme tokens (see docs/astryx-token-mapping.md). No Astryx code
+runs in IlhamzarSheet; its postinstall script was never executed
+(--ignore-scripts).
+
+Bundled font note: @astryxdesign/theme-neutral ships Figtree woff2 files
+under fonts/ with fonts/figtree.LICENSE.txt (SIL Open Font License 1.1).
+IlhamzarSheet does not embed or redistribute those font files; the font
+is referenced by name only in the token mapping.

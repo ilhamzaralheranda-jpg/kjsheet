@@ -1,0 +1,11 @@
+{
+  "name": "ilhamzarsheet-astryx-reference",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Contained Astryx token reference for IlhamzarSheet. Not a runtime dependency; Rust app does not use React/StyleX. Installed with --ignore-scripts.",
+  "license": "MIT",
+  "dependencies": {
+    "@astryxdesign/core": "0.7.32",
+    "@astryxdesign/theme-neutral": "0.7.32"
+  }
+}
